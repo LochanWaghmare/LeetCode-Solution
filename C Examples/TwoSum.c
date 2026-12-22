@@ -3,7 +3,7 @@ int main (){
     int i, j, target, value, found=0;
     printf("enter the number of elements");
     scanf("%d",& value);
-    int num[value];
+    int num[100];
     printf("enter the target:");
     scanf("%d",& target); 
     printf("enter the elements of array");
